@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPFyberAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber/releases/download/15.19.0/TPFyberAdapter-15.19.0.xcframework.zip",
-            checksum: "3bbe770bc2f79c78e79b32e8a2a69c48440eb4d44193afa7ba6487851c06d3a9"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber/releases/download/15.20.0/TPFyberAdapter-15.20.0.xcframework.zip",
+            checksum: "221f0f316a85d17837755a78f8911f64d4cf03c74a03a7c605face0ad9969782"
         ),
     ]
 )
