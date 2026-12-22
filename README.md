@@ -1,6 +1,6 @@
 # TradPlus Fyber Adapter Swift Package
 
-Swift Package Manager support for the TradPlus Fyber adapter (15.20.0).
+Swift Package Manager support for the TradPlus Fyber adapter (15.20.1).
 
 ## Installation
 
@@ -9,13 +9,13 @@ https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber.git
 ```
 
 ```swift
-.package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber.git", exact: "15.20.0")
+.package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber.git", exact: "15.20.1")
 ```
 
 Third-party dependency: Fyber SDK `8.5.2`. Minimum iOS 15.
 
 ## Notes
 
-- This package automatically resolves `TradPlusAdSDK` 15.20.0.
+- This package automatically resolves `TradPlusAdSDK` 15.20.1.
 - **Required:** add `$(inherited) -ObjC` to the app target's `Other Linker Flags` for both Debug and Release configurations.
 - Adapter classes are discovered by name at runtime. Without `-ObjC`, the app may build successfully while adapter classes are omitted from the executable.
